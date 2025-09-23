@@ -2,7 +2,12 @@
 
 Una aplicación de Pokedex desarrollada en **Flutter**, utilizando **Clean Architecture** (Domain, Data, Presentation) y **Provider** para la gestión de estado. La app permite listar, buscar y marcar Pokémon como favoritos, así como ver el detalle completo de cada uno, incluyendo sus estadísticas, habilidades y cadena evolutiva.
 
-<img width="1440" height="3120" alt="Image" src="https://github.com/user-attachments/assets/543046ae-b1fd-4921-ad23-80b964b2ab4e" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/543046ae-b1fd-4921-ad23-80b964b2ab4e" alt="Home Page" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/a9a0936c-7d12-4e1a-99c2-6cce1df78622" alt="Home Page" width="250" height="500"/>
+</p>
+
+
 
 ---
 
