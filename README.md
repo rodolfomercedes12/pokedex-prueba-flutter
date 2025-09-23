@@ -2,6 +2,17 @@
 
 Una aplicación de Pokedex desarrollada en **Flutter**, utilizando **Clean Architecture** (Domain, Data, Presentation) y **Provider** para la gestión de estado. La app permite listar, buscar y marcar Pokémon como favoritos, así como ver el detalle completo de cada uno, incluyendo sus estadísticas, habilidades y cadena evolutiva.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7fb57d1f-c7f5-4202-95f0-fd775f3d4ceb" alt="Home Page" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/a9a0936c-7d12-4e1a-99c2-6cce1df78622" alt="Details Page" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/34e5576e-f3c4-43e3-8c2d-350b5b357160" alt="Details Page 2" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/cff4570b-3781-46c3-b434-ce5106276070" alt="Favorites Page" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/b9a845bc-5f60-4522-b559-2bb5c7cb49ac" alt="Favorites Page" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/2cf470a5-7334-4bab-bf12-e18f0df0bc06" alt="Favorites Page" width="250" height="500"/>
+</p>
+
+
+
 ---
 
 ## Características principales
@@ -15,7 +26,7 @@ Una aplicación de Pokedex desarrollada en **Flutter**, utilizando **Clean Archi
   - Buscar Pokémon por nombre en tiempo real.
 
 - **Ordenamiento**
-  - Ordenar Pokémon por tipo de ataque, ascendente o descendente.
+  - Ordenar Pokémon por número de ataque, ascendente o descendente.
 
 - **Favoritos**
   - Guardar favoritos de manera persistente usando `SharedPreferences`.
@@ -47,32 +58,37 @@ La aplicación sigue **Clean Architecture** para mantener la **separación de re
 - Código más limpio, modular y fácil de mantener.  
 - Facilita pruebas unitarias y de widgets.  
 - Permite cambiar la implementación de datos sin afectar la UI.  
-- Provider es ligero, sencillo de usar y muy integrado con Flutter, ideal para apps pequeñas y medianas.
+- Provider es ligero, sencillo de usar y muy integrado con Flutter.
+
+<img src="https://github.com/user-attachments/assets/9d4e45c7-6eb7-4f98-928d-f8080d501837" alt="Favorites Page" width="250" height="500"/>
+
 
 ---
 
 
 ## Instalación y ejecución
 
-# Clonar el repositorio y moverse al directorio del proyecto
+# Clonar el repositorio
 git clone https://github.com/rodolfomercedes12/pokedex-prueba-flutter
+
+# Moverse al directorio del proyecto
 cd pokedex-prueba-flutter
 
-# Instalar dependencias
+# Instalar dependencias (Ejecutar en la terminal)
 flutter pub get
 
 # Seleccionar un dispositivo físico o simulador
 
-# Ejecutar la aplicación en modo debug
+# Ejecutar la aplicación en modo debug (Ejecutar en la terminal)
 flutter run
 
-# Ejecutar los tests
+# Ejecutar los tests (Ejecutar en la terminal)
 flutter test
 
-# Construir APK de release para Android
+# Construir APK de release para Android (Ejecutar en la terminal)
 flutter build apk --release
 
-# O construir App Bundle
+# O construir App Bundle (Ejecutar en la terminal)
 flutter build appbundle --release
 
 # Construir IPA para iOS (requiere macOS y Xcode)
