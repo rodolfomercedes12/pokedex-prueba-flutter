@@ -6,9 +6,9 @@ Una aplicación de Pokedex desarrollada en **Flutter**, utilizando **Clean Archi
   <img src="https://github.com/user-attachments/assets/7fb57d1f-c7f5-4202-95f0-fd775f3d4ceb" alt="Home Page" width="250" height="500"/>
   <img src="https://github.com/user-attachments/assets/a9a0936c-7d12-4e1a-99c2-6cce1df78622" alt="Details Page" width="250" height="500"/>
   <img src="https://github.com/user-attachments/assets/34e5576e-f3c4-43e3-8c2d-350b5b357160" alt="Details Page 2" width="250" height="500"/>
-  <img src="https://github.com/user-attachments/assets/cff4570b-3781-46c3-b434-ce5106276070" alt="Favorites Page" width="250" height="500"/>
-  <img src="https://github.com/user-attachments/assets/b9a845bc-5f60-4522-b559-2bb5c7cb49ac" alt="Favorites Page" width="250" height="500"/>
-  <img src="https://github.com/user-attachments/assets/2cf470a5-7334-4bab-bf12-e18f0df0bc06" alt="Favorites Page" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/cff4570b-3781-46c3-b434-ce5106276070" alt="Filter By Name" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/b9a845bc-5f60-4522-b559-2bb5c7cb49ac" alt="Filter By Attack" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/1376e300-b834-4814-9879-f54a92d0891c" alt="Favorites Page" width="250" height="500"/>
 </p>
 
 
