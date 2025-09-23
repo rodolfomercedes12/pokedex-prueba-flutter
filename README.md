@@ -4,7 +4,9 @@ Una aplicación de Pokedex desarrollada en **Flutter**, utilizando **Clean Archi
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/543046ae-b1fd-4921-ad23-80b964b2ab4e" alt="Home Page" width="250" height="500"/>
-  <img src="https://github.com/user-attachments/assets/a9a0936c-7d12-4e1a-99c2-6cce1df78622" alt="Home Page" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/a9a0936c-7d12-4e1a-99c2-6cce1df78622" alt="Details Page" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/34e5576e-f3c4-43e3-8c2d-350b5b357160" alt="Details Page 2" width="250" height="500"/>
+  <img src="https://github.com/user-attachments/assets/c7afd367-89f9-4791-a1b9-02bf75a5fb6a" alt="Favorites Page" width="250" height="500"/>
 </p>
 
 
