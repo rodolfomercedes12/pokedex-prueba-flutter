@@ -69,13 +69,45 @@ class _HomePageState extends State<HomePage> {
               );
             },
           ),
-          PopupMenuButton(
+          PopupMenuButton<String>(
             onSelected: (v) {
-              // manejar sort/orden
+              final prov =
+                  Provider.of<PokemonListProvider>(context, listen: false);
+              if (v == 'attack_asc') {
+                prov.setSort(SortCriterion.attack, SortOrder.asc);
+              } else if (v == 'attack_desc') {
+                prov.setSort(SortCriterion.attack, SortOrder.desc);
+              }
             },
-            itemBuilder: (_) => const [
-              PopupMenuItem(child: Text('Ordenar por tipo'), value: 'type'),
-              PopupMenuItem(child: Text('Ordenar por ataque'), value: 'attack'),
+            icon: const Icon(Icons.sort),
+            color: Colors.black87,
+            elevation: 8,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(12),
+            ),
+            itemBuilder: (_) => [
+              PopupMenuItem(
+                value: 'attack_asc',
+                child: Row(
+                  children: const [
+                    Icon(Icons.arrow_upward, color: Colors.white),
+                    SizedBox(width: 8),
+                    Text('Ataque Ascendente',
+                        style: TextStyle(color: Colors.white)),
+                  ],
+                ),
+              ),
+              PopupMenuItem(
+                value: 'attack_desc',
+                child: Row(
+                  children: const [
+                    Icon(Icons.arrow_downward, color: Colors.white),
+                    SizedBox(width: 8),
+                    Text('Ataque Descendente',
+                        style: TextStyle(color: Colors.white)),
+                  ],
+                ),
+              ),
             ],
           )
         ],
