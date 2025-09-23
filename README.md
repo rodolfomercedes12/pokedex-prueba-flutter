@@ -1,16 +1,79 @@
-# pokedex_prueba_flutter
+# Pokedex Flutter App
 
-A new Flutter project.
+Una aplicación de Pokedex desarrollada en **Flutter**, utilizando **Clean Architecture** (Domain, Data, Presentation) y **Provider** para la gestión de estado. La app permite listar, buscar y marcar Pokémon como favoritos, así como ver el detalle completo de cada uno, incluyendo sus estadísticas, habilidades y cadena evolutiva.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Características principales
 
-A few resources to get you started if this is your first Flutter project:
+- **Listado de Pokémon**
+  - Grid con imagen oficial, nombre, número, ataque y tipo.
+  - Paginación / Infinite scroll (primeros 100 Pokémon).
+  - Botón para marcar Pokémon como favorito.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Filtrado**
+  - Buscar Pokémon por nombre en tiempo real.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Ordenamiento**
+  - Ordenar Pokémon por tipo de ataque, ascendente o descendente.
+
+- **Favoritos**
+  - Guardar favoritos de manera persistente usando `SharedPreferences`.
+  - Vista dedicada para Pokémon favoritos.
+
+- **Detalle de Pokémon**
+  - Imagen oficial en un contenedor con color según el tipo.
+  - Información de altura, peso, tipos y habilidades.
+  - Visualización de estadísticas base con barras de progreso.
+  - Cadena evolutiva.
+  - Botón “Favorito” persistente.
+
+---
+
+## Arquitectura de la aplicación
+
+La aplicación sigue **Clean Architecture** para mantener la **separación de responsabilidades y escalabilidad**:
+
+- **Domain**: Contiene las entidades y los casos de uso (`usecases`). Es la capa más abstracta y **no depende de Flutter ni de ninguna librería externa**, lo que facilita la reutilización de lógica.
+
+- **Data**: Incluye los **DataSources** (remoto y local) y los **Repositories**, responsables de obtener y persistir datos. Esta capa implementa la lógica de cómo obtener los datos, mientras que el dominio solo define qué se necesita.
+
+- **Presentation**: Contiene páginas, widgets y **Providers**. Aquí se maneja la UI y el estado de manera reactiva. Usar **Provider** permite:
+  - Mantener la UI desacoplada de la lógica de negocio.
+  - Notificar cambios de estado automáticamente a los widgets que dependen de los datos.
+  - Facilitar la lectura y mantenibilidad del código.
+  
+**Beneficios de porqué usé Clean Architecture y Provider**:  
+- Código más limpio, modular y fácil de mantener.  
+- Facilita pruebas unitarias y de widgets.  
+- Permite cambiar la implementación de datos sin afectar la UI.  
+- Provider es ligero, sencillo de usar y muy integrado con Flutter, ideal para apps pequeñas y medianas.
+
+---
+
+
+## Instalación y ejecución
+
+# Clonar el repositorio y moverse al directorio del proyecto
+git clone https://github.com/rodolfomercedes12/pokedex-prueba-flutter
+cd pokedex-prueba-flutter
+
+# Instalar dependencias
+flutter pub get
+
+# Seleccionar un dispositivo físico o simulador
+
+# Ejecutar la aplicación en modo debug
+flutter run
+
+# Ejecutar los tests
+flutter test
+
+# Construir APK de release para Android
+flutter build apk --release
+
+# O construir App Bundle
+flutter build appbundle --release
+
+# Construir IPA para iOS (requiere macOS y Xcode)
+flutter build ios --release
