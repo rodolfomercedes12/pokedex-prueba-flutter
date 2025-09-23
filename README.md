@@ -56,7 +56,30 @@ La aplicación sigue **Clean Architecture** para mantener la **separación de re
 - Código más limpio, modular y fácil de mantener.  
 - Facilita pruebas unitarias y de widgets.  
 - Permite cambiar la implementación de datos sin afectar la UI.  
-- Provider es ligero, sencillo de usar y muy integrado con Flutter, ideal para apps pequeñas y medianas.
+- Provider es ligero, sencillo de usar y muy integrado con Flutter.
+
+---
+
+## Diagrama de Arquitectura (Mermaid)
+
+```mermaid
+flowchart TD
+    A[Presentation Layer\n(UI + Providers)] -->|Usa| B[Domain Layer\n(Entities + Use Cases)]
+    B -->|Define contratos| C[Data Layer\n(Repositories + DataSources)]
+    C -->|Remote| D[(PokeAPI REST)]
+    C -->|Local| E[(SharedPreferences)]
+
+    classDef presentation fill:#f87171,stroke:#333,stroke-width:2px,color:#fff;
+    classDef domain fill:#60a5fa,stroke:#333,stroke-width:2px,color:#fff;
+    classDef data fill:#34d399,stroke:#333,stroke-width:2px,color:#fff;
+    classDef external fill:#ccc,stroke:#333,stroke-width:1px,color:#000;
+
+    class A presentation
+    class B domain
+    class C data
+    class D,E external
+```
+
 
 ---
 
