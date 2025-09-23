@@ -63,25 +63,27 @@ La aplicación sigue **Clean Architecture** para mantener la **separación de re
 
 ## Instalación y ejecución
 
-# Clonar el repositorio y moverse al directorio del proyecto
+# Clonar el repositorio
 git clone https://github.com/rodolfomercedes12/pokedex-prueba-flutter
+
+# Moverse al directorio del proyecto
 cd pokedex-prueba-flutter
 
-# Instalar dependencias
+# Instalar dependencias (Ejecutar en la terminal)
 flutter pub get
 
 # Seleccionar un dispositivo físico o simulador
 
-# Ejecutar la aplicación en modo debug
+# Ejecutar la aplicación en modo debug (Ejecutar en la terminal)
 flutter run
 
-# Ejecutar los tests
+# Ejecutar los tests (Ejecutar en la terminal)
 flutter test
 
-# Construir APK de release para Android
+# Construir APK de release para Android (Ejecutar en la terminal)
 flutter build apk --release
 
-# O construir App Bundle
+# O construir App Bundle (Ejecutar en la terminal)
 flutter build appbundle --release
 
 # Construir IPA para iOS (requiere macOS y Xcode)
